@@ -1,0 +1,169 @@
+/* ===== Reset & Base ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== Center all top-level content horizontally ===== */
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+/* ===== Standardized Form ===== */
+form {
+  width: 100%;
+  max-width: 450px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 30px;
+  margin: 20px auto;
+}
+
+form > div {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #444;
+}
+
+form input,
+form select {
+  margin-top: 6px;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+form input:focus,
+form select:focus {
+  border-color: #4a90d9;
+}
+
+form button,
+button {
+  padding: 10px 20px;
+  background-color: #4a90d9;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+form button:hover,
+button:hover {
+  background-color: #357ab8;
+}
+
+/* ===== Standardized Table ===== */
+table {
+  width: 100%;
+  max-width: 900px;
+  border-collapse: collapse;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 20px auto;
+}
+
+thead {
+  background-color: #4a90d9;
+  color: #fff;
+}
+
+th,
+td {
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 14px;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+
+tbody tr:hover {
+  background-color: #f0f6ff;
+}
+
+/* Inline inputs inside table cells */
+td input,
+td select {
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 13px;
+  width: 100%;
+  outline: none;
+}
+
+td input:focus,
+td select:focus {
+  border-color: #4a90d9;
+}
+
+/* Action buttons inside table */
+td button {
+  padding: 6px 14px;
+  font-size: 13px;
+  margin-right: 6px;
+}
+
+/* ===== Error Text ===== */
+section h2 {
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+/* ===== Dashboard Layout ===== */
+.dashboard {
+  position: relative;
+  width: 100%;
+  padding-top: 20px;
+}
+
+/* ===== Logout Button (Top-Right Corner) ===== */
+.logout-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #e74c3c;
+  color: #fff;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background-color: #c0392b;
+}

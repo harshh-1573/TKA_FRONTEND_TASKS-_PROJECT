@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "name": "Suraj",
+      "mobile": "8010115733",
+      "email": "surajjude@gmail.com",
+      "password": "Suraj",
+      "role": "admin",
+      "id": "101"
+    },
+    {
+      "name": "jeff",
+      "email": "jeff@gmail.com",
+      "mobile": "8010115734",
+      "password": "Jeff Bezos",
+      "role": "user",
+      "id": "nZO8KNmTt1s"
+    },
+    {
+      "name": "Steve",
+      "email": "steve@gmail.com",
+      "mobile": "45678",
+      "password": "Steve",
+      "role": "user",
+      "id": "KszpcRaj964"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
