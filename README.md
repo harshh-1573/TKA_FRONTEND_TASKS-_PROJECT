@@ -1,16 +1,68 @@
-# React + Vite
+# React Login Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based login application with role-based access control. Users can register and log in, and are redirected to different dashboards based on their role (admin or user).
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- User registration with form validation
+- Login authentication
+- Role-based dashboards:
+  - **Admin Dashboard** — View, edit, and delete users
+  - **User Dashboard** — View profile information
+- Data persistence using JSON Server
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19 (Vite)
+- Axios for API calls
+- JSON Server as mock backend
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js installed on your machine
+
+### Installation
+
+```bash
+git clone https://github.com/Surajjude/react-login-application.git
+cd react-login-application
+npm install
+```
+
+### Run JSON Server (backend)
+
+```bash
+npx json-server db.json --port 8080
+```
+
+### Run React App (frontend)
+
+```bash
+npm run dev
+```
+
+The app will be available at `http://localhost:5173`
+
+## Project Structure
+
+```
+src/
+├── App.jsx              # Main app with routing logic
+├── main.jsx             # Entry point
+├── index.css            # Global styles
+├── components/
+│   ├── Login.jsx        # Login page
+│   ├── Form.jsx         # Registration form
+│   ├── AdminDashboard.jsx  # Admin panel (CRUD operations)
+│   └── UserDashboard.jsx   # User profile view
+db.json                  # Mock database for JSON Server
+```
+
+## Default Credentials
+
+| Role  | Email               | Password |
+|-------|---------------------|----------|
+| Admin | surajjude@gmail.com | Suraj    |
+| User  | jeff@gmail.com      | Jeff Bezos |
