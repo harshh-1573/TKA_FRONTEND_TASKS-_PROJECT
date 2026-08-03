@@ -9,20 +9,20 @@
       "id": "101"
     },
     {
-      "name": "jeff",
-      "email": "jeff@gmail.com",
-      "mobile": "8010115734",
-      "password": "Jeff Bezos",
-      "role": "user",
-      "id": "nZO8KNmTt1s"
+      "name": "Harsh Gorantiwar",
+      "email": "harsh@gmail.com",
+      "mobile": "9977006655",
+      "password": "Harsh",
+      "role": "admin",
+      "id": "bLxSwq2Jfus"
     },
     {
-      "name": "Steve",
-      "email": "steve@gmail.com",
-      "mobile": "45678",
-      "password": "Steve",
+      "name": "jeff",
+      "email": "jeff@gmail.com",
+      "mobile": "567895678",
+      "password": "Jeff",
       "role": "user",
-      "id": "KszpcRaj964"
+      "id": "ulZPxOJE8Ng"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
