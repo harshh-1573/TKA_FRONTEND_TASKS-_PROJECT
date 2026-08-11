@@ -1,0 +1,50 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "harsh@gmail.com",
+      "number": "9876543210",
+      "age": 25,
+      "role": "admin",
+      "password": "123",
+      "image": "https://i.pravatar.cc/150?img=12"
+    },
+    {
+      "id": "3",
+      "name": "Amit@123",
+      "number": "9876543212",
+      "age": 28,
+      "role": "user",
+      "password": "Amit@123",
+      "image": "https://i.pravatar.cc/150?img=33"
+    },
+    {
+      "id": "4",
+      "name": "Sneha Joshi",
+      "number": "9876543213",
+      "age": 26,
+      "role": "user",
+      "password": "Sneha@123",
+      "image": "https://i.pravatar.cc/150?img=32"
+    },
+    {
+      "id": "5",
+      "name": "Vikram Singh",
+      "number": "9876543214",
+      "age": 30,
+      "role": "admin",
+      "password": "Vikram@123",
+      "image": "https://i.pravatar.cc/150?img=11"
+    },
+    {
+      "name": "suraj",
+      "number": "56789",
+      "age": "23",
+      "role": "admin",
+      "password": "Suraj123@",
+      "image": "https://randomuser.me/api/portraits/men/1.jpg",
+      "id": "Zcp1qoyXsQQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

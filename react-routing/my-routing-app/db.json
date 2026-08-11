@@ -1,0 +1,179 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Aarav Sharma",
+      "age": 20,
+      "gender": "Male",
+      "course": "B.Tech",
+      "branch": "Computer Science",
+      "year": 2,
+      "email": "admin@gmail.com",
+      "password": "1234",
+      "role": "admin",
+      "marks": 88
+    },
+    {
+      "id": 2,
+      "name": "Priya Verma",
+      "age": 21,
+      "gender": "Female",
+      "course": "BCA",
+      "branch": "Information Technology",
+      "year": 3,
+      "email": "student1@gmail.com",
+      "password": "1234",
+      "role": "student",
+      "marks": 91
+    },
+    {
+      "id": 3,
+      "name": "Rohan Singh",
+      "age": 19,
+      "gender": "Male",
+      "course": "B.Sc",
+      "branch": "Mathematics",
+      "year": 1,
+      "email": "student2@gmail.com",
+      "password": "1234",
+      "role": "student",
+      "marks": 79
+    }
+  ],
+
+
+
+
+  "employees": [
+    {
+      "id": 1,
+      "name": "Harsh Gorantiwar",
+      "username": "harsh",
+      "email": "harsh@gmail.com",
+      "password": "qwe",
+      "role": "admin",
+      "position": "Software Developer",
+      "salary": 50000,
+      "phone": "9876543210",
+      "city": "Pune",
+      "photo": "https://i.pravatar.cc/150?img=12"
+    },
+    {
+      "id": 2,
+      "name": "Rahul Sharma",
+      "username": "rahul",
+      "email": "rahul@gmail.com",
+      "password": "qwe",
+      "role": "employee",
+      "position": "Frontend Developer",
+      "salary": 45000,
+      "phone": "9876543211",
+      "city": "Mumbai",
+      "photo": "https://i.pravatar.cc/150?img=11"
+    },
+    {
+      "id": 3,
+      "name": "Amit Patil",
+      "username": "amit",
+      "email": "amit@gmail.com",
+      "password": "qwe",
+      "role": "employee",
+      "position": "Backend Developer",
+      "salary": 48000,
+      "phone": "9876543212",
+      "city": "Nagpur",
+      "photo": "https://i.pravatar.cc/150?img=13"
+    },
+    {
+      "id": 4,
+      "name": "Sneha Reddy",
+      "username": "sneha",
+      "email": "sneha@gmail.com",
+      "password": "qwe",
+      "role": "employee",
+      "position": "UI/UX Designer",
+      "salary": 42000,
+      "phone": "9876543213",
+      "city": "Hyderabad",
+      "photo": "https://i.pravatar.cc/150?img=5"
+    },
+    {
+      "id": 5,
+      "name": "Vikram Malhotra",
+      "username": "vikram",
+      "email": "vikram@gmail.com",
+      "password": "qwe",
+      "role": "employee",
+      "position": "Product Manager",
+      "salary": 60000,
+      "phone": "9876543214",
+      "city": "Bangalore",
+      "photo": "https://i.pravatar.cc/150?img=8"
+    },
+    {
+      "id": 6,
+      "name": "Neha Gupta",
+      "username": "neha",
+      "email": "neha@gmail.com",
+      "password": "qwe",
+      "role": "employee",
+      "position": "QA Engineer",
+      "salary": 40000,
+      "phone": "9876543215",
+      "city": "Delhi",
+      "photo": "https://i.pravatar.cc/150?img=9"
+    },
+    {
+      "id": 7,
+      "name": "Aditya Sen",
+      "username": "aditya",
+      "email": "aditya@gmail.com",
+      "password": "qwe",
+      "role": "employee",
+      "position": "DevOps Engineer",
+      "salary": 52000,
+      "phone": "9876543216",
+      "city": "Kolkata",
+      "photo": "https://i.pravatar.cc/150?img=15"
+    },
+    {
+      "id": 8,
+      "name": "Pooja Joshi",
+      "username": "pooja",
+      "email": "pooja@gmail.com",
+      "password": "qwe",
+      "role": "employee",
+      "position": "HR Specialist",
+      "salary": 38000,
+      "phone": "9876543217",
+      "city": "Ahmedabad",
+      "photo": "https://i.pravatar.cc/150?img=16"
+    },
+    {
+      "id": 9,
+      "name": "Siddharth Rao",
+      "username": "sid",
+      "email": "sid@gmail.com",
+      "password": "qwe",
+      "role": "admin",
+      "position": "Engineering Manager",
+      "salary": 75000,
+      "phone": "9876543218",
+      "city": "Chennai",
+      "photo": "https://i.pravatar.cc/150?img=33"
+    },
+    {
+      "id": 10,
+      "name": "Anjali Nair",
+      "username": "anjali",
+      "email": "anjali@gmail.com",
+      "password": "qwe",
+      "role": "employee",
+      "position": "Data Analyst",
+      "salary": 46000,
+      "phone": "9876543219",
+      "city": "Kochi",
+      "photo": "https://i.pravatar.cc/150?img=20"
+    }
+  ]
+}
